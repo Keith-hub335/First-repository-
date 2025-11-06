@@ -1,0 +1,196 @@
+nav{
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+
+}
+nav ul li{
+    margin: 0 30px 0 30px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+nav ul li a:hover{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.hero-image{
+    background-image: url("https://media.istockphoto.com/id/930575164/photo/small-catholic-church.jpg?s=1024x1024&w=is&k=20&c=kp_3MttFUDJNiIKramy_cgJ5ES302lMninlLZmWpWmI=");
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-border: blue;
+}
+.hero-text{
+    text-align: center;
+    position: relative;
+    top: 10%;
+    font-size: 50px;
+    color: orange;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer{
+    text-align: center;
+    background-color: orange;
+    padding: 10px;
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+}
+#content{
+    color: black;
+    font-weight: bold;
+    font-family: Arial;
+    background-color: coral;
+    text-align: center;
+    text-width: 15px;
+    padding: 10 20px;
+    border-radius: 10px;
+}
+
+main{
+    background-color: #FFFFFF;
+    padding: 22px;
+}
+.about-us h1{
+    text-align: center;
+    font-size: 33px;
+    color: coral;
+}
+.about-us h2{
+    font-size: 24px;
+    color: coral;
+    border-bottom: 2px solid coral;
+    text-align: center
+}
+.about-us p{
+    text-align: center;
+    font-family: cursive;
+
+}
+.about-us ul li{
+    font-weight: italic;
+    font-family: cursive;
+    font-size: 20px;
+
+
+}
+.about-us ol li{
+    font-family: cursive;
+    font-size: 20px;
+
+}
+.about-us h4 p{
+    font-family: cursive;
+    text-align: relative;
+    font-weight: bold;
+}
+.about-us h4{
+    text-align: center;
+    color: coral;
+    border-bottom: 2px solid coral;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    background-color: brown;
+    height: 100vh;
+}
+.form{
+    flex; 1;
+    max-width: 400px;
+}
+.map{
+    flex: 1;
+    justify-content: left;
+
+}
+.map iframe{
+    width: 100%;
+    height: 250px;
+}
+.form-group{
+    margin-bottom:20px;
+}
+.input[type="text"], textarea{
+    width: 100%;
+    padding: 5px;
+}
+input[type="submit"]{
+    padding; 10px 20px;
+    background-color: blue;
+    color: white;
+    broder: none;
+}
+.table-container{
+    width: 800px;
+    margin: 20px;
+
+}
+table{
+    width: 100%;
+}
+thead th{
+    background: blue;
+    color: white;
+    text-align: left;
+}
+tbody td{
+    background: #5DE2E7;
+    padding: 2px;
+}
+
+.gallery-container {
+  width: 50%;
+  margin-top: 1%;
+
+}
+
+.row{
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: top;
+}
+
+.gallery-item img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 3%;
+}
+
+.gallery-item img:hover {
+  border-radius: 60px;
+  padding: 10px;
+}
+.carousel-inner{
+    padding: 20px;
+}
+.carousel-item img{
+    width: 300px;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    height: 100vh;
+
+}
+
+
+
